@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Grid</title>
+	<style>
+		.container{
+			display:grid;
+			grid-template-columns:250px 250px 250px 250px ;
+			grid-template-rows:100px 200px 300px ;
+			background: green;
+
+
+		}
+		.container>div{
+			background: steelblue;
+			padding:20px;
+			color: white;
+			border: 2px solid red;
+ 
+		}
+
+
+		/*div::after{
+			content:"HELLO" ;
+			color:orange ;
+
+		}
+
+
+		div::before{
+			content:"TM" ;
+			color:purple ;
+
+		}*/
+
+
+
+	</style>
+</head>
+<body>
+
+	<div class="container">
+		<div>one</div>
+		<div>two</div>
+		<div>three</div>
+		<div>four</div>
+
+		<div>five</div>
+		<div>six</div>
+		<div>seven</div>
+		<div>eight</div>
+
+		<div>nine</div>
+		<div>ten</div>
+		<div>eleven</div>
+		<div>twelve</div>
+	</div>
+
+</body>
+</html>
